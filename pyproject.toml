@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "mvr-ai-engine"
+version = "0.1.0"
+description = "AI-powered cross-service change automation MVP"
+authors = ["mahendraachwale8007-dev <>"]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.95.0"
+uvicorn = {extras = ["standard"], version = "^0.22.0"}
+Pydantic = "^2.5.0"
+pytest = "^7.4.0"
+
+[tool.poetry.dev-dependencies]
+
+[build-system]
+requires = ["poetry-core>=1.4.0"]
+build-backend = "poetry.core.masonry.api"
